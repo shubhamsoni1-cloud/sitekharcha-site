@@ -16,9 +16,10 @@
 <ul>
 <li><b>Your Google account email and name</b>, when you sign in with Google. Used only to sign you in and to link you to your business.</li>
 <li><b>Business records you enter</b>: business name, GSTIN, address, logo, bank and cash accounts, sites, vendors, clients, entries, bills, invoices, cash receipts, partner shares, and labour hazri (worker names, phone numbers, day rates, attendance, advances and payments).</li>
-<li><b>Emails of partners you invite</b>, so they can open the same books.</li>
+<li><b>Emails of partners and staff you invite</b>, so they can open the same books.</li>
+<li><b>Bill photos you choose to attach</b> to an entry (taken with your camera or picked from your gallery). The app only sees the photo you pick.</li>
 </ul>
-<p>We do <b>not</b> collect your location, contacts, photos, SMS, call logs or device identifiers. There are <b>no ads, no analytics and no tracking</b> in the app.</p>
+<p>We do <b>not</b> collect your location, contacts, SMS, call logs or device identifiers, or any photo you did not attach yourself. There are <b>no ads, no analytics and no tracking</b> in the app.</p>
 
 <h2>2. Microphone (voice entry)</h2>
 <p>If you tap the mic, your phone's own speech recognition (provided by Google on your phone) turns your voice into text. SiteKharcha receives only that text, fills in the entry, and does not record or store audio.</p>
@@ -30,7 +31,7 @@
 <ul>
 <li>On your phone, in the app's private storage.</li>
 <li>Once a day, a backup file of your books is saved on your phone in Documents / SiteKharcha (the last 7 are kept). It stays on your phone; you can switch it off in the app.</li>
-<li>In our cloud database, hosted by <b>Supabase</b>, so your books are backed up and shared with your partners. Data is sent over encrypted connections (HTTPS).</li>
+<li>In our cloud database and file storage, hosted by <b>Supabase</b>, so your books and bill photos are backed up and shared with your partners. Data is sent over encrypted connections (HTTPS). Bill photos are kept in a private folder of your business.</li>
 <li>Only people you add to your business can open its books, at the access level you give them (Admin, Partner, View only).</li>
 </ul>
 
@@ -43,7 +44,7 @@
 <h2 id="deletion">7. Keeping and deleting your data</h2>
 <ul>
 <li>We keep your data while your account is active.</li>
-<li><b>Delete in the app:</b> More → Delete my account. Your sign-in and your access are removed at once. A business where you were the only member is deleted with all its records.</li>
+<li><b>Delete in the app:</b> More → Delete my account. Your sign-in and your access are removed at once. A business where you were the only member is deleted with all its records and bill photos.</li>
 <li>A business shared with partners stays for them, because the books also belong to them. If you are its only Admin, make another partner Admin first.</li>
 <li><b>Without the app:</b> see <a href="delete-account.html">Delete your SiteKharcha account</a>. We complete email requests within 30 days.</li>
 <li>Copies in our hosting provider's backups are removed automatically within 30 days.</li>
@@ -77,15 +78,16 @@
 <ul>
 <li><b>आपका Google ईमेल और नाम</b> — सिर्फ साइन-इन और आपको आपके बिज़नेस से जोड़ने के लिए।</li>
 <li><b>आपके डाले हुए बिज़नेस रिकॉर्ड</b> — बिज़नेस का नाम, GSTIN, पता, लोगो, बैंक और कैश खाते, साइट, वेंडर, क्लाइंट, एंट्री, बिल, इनवॉइस, कैश रसीद, पार्टनर हिस्सा, और लेबर हाज़री (मज़दूर का नाम, फोन, रेट, हाज़िरी, एडवांस, पेमेंट)।</li>
-<li><b>पार्टनर के ईमेल</b> जिन्हें आप जोड़ते हैं, ताकि वे वही खाते देख सकें।</li>
+<li><b>पार्टनर और स्टाफ के ईमेल</b> जिन्हें आप जोड़ते हैं, ताकि वे वही खाते देख सकें।</li>
+<li><b>बिल की फोटो</b> जो आप खुद किसी एंट्री में लगाते हैं (कैमरा या गैलरी से)। ऐप को सिर्फ वही फोटो मिलती है जो आप चुनते हैं।</li>
 </ul>
-<p>हम आपकी लोकेशन, कॉन्टैक्ट, फोटो, SMS, कॉल लॉग या डिवाइस ID <b>नहीं</b> लेते। ऐप में <b>कोई विज्ञापन, एनालिटिक्स या ट्रैकिंग नहीं</b> है।</p>
+<p>हम आपकी लोकेशन, कॉन्टैक्ट, SMS, कॉल लॉग, डिवाइस ID या कोई फोटो जो आपने खुद नहीं लगाई, <b>नहीं</b> लेते। ऐप में <b>कोई विज्ञापन, एनालिटिक्स या ट्रैकिंग नहीं</b> है।</p>
 <h2>2. माइक (बोलकर एंट्री)</h2>
 <p>माइक दबाने पर आपके फोन की अपनी आवाज़-पहचान (Google) आवाज़ को टेक्स्ट में बदलती है। SiteKharcha को सिर्फ टेक्स्ट मिलता है; आवाज़ रिकॉर्ड या सेव नहीं होती।</p>
 <h2>3. नोटिफिकेशन</h2>
 <p>एंट्री का रोज़ का रिमाइंडर और हाज़री रिमाइंडर आपके फोन पर ही सेट होते हैं। इसके लिए कोई डेटा कहीं नहीं भेजा जाता। ऐप में इन्हें बंद कर सकते हैं।</p>
 <h2>4. डेटा कहाँ रहता है</h2>
-<ul><li>आपके फोन में, ऐप की निजी जगह में।</li><li>रोज़ एक बार आपके खातों की बैकअप फाइल फोन में Documents / SiteKharcha में सेव होती है (आखिरी 7 रखी जाती हैं)। यह आपके फोन में ही रहती है; ऐप में बंद कर सकते हैं।</li><li>हमारे क्लाउड डेटाबेस (<b>Supabase</b>) में, ताकि बैकअप रहे और पार्टनर देख सकें। डेटा एन्क्रिप्टेड कनेक्शन (HTTPS) से जाता है।</li><li>सिर्फ वही लोग खाते देख सकते हैं जिन्हें आप जोड़ते हैं, उतनी ही पहुँच के साथ जितनी आप देते हैं।</li></ul>
+<ul><li>आपके फोन में, ऐप की निजी जगह में।</li><li>रोज़ एक बार आपके खातों की बैकअप फाइल फोन में Documents / SiteKharcha में सेव होती है (आखिरी 7 रखी जाती हैं)। यह आपके फोन में ही रहती है; ऐप में बंद कर सकते हैं।</li><li>हमारे क्लाउड डेटाबेस और फाइल स्टोरेज (<b>Supabase</b>) में, ताकि खाते और बिल फोटो का बैकअप रहे और पार्टनर देख सकें। डेटा एन्क्रिप्टेड कनेक्शन (HTTPS) से जाता है। बिल फोटो आपके बिज़नेस के निजी फोल्डर में रहती हैं।</li><li>सिर्फ वही लोग खाते देख सकते हैं जिन्हें आप जोड़ते हैं, उतनी ही पहुँच के साथ जितनी आप देते हैं।</li></ul>
 <h2>5. किसके साथ शेयर</h2>
 <p>हम आपका डेटा बेचते या किराए पर नहीं देते। सिर्फ ऐप चलाने वाली सेवाओं (Supabase, Google) के साथ, या कानून के हिसाब से ज़रूरी हो तो। आप खुद जो फाइल या पर्ची WhatsApp पर भेजते हैं, वह उसी के पास जाती है जिसे आप भेजते हैं।</p>
 <h2>6. मज़दूरों की जानकारी</h2>
